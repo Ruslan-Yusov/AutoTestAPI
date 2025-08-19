@@ -1,0 +1,49 @@
+{
+  "test_case_get": [
+    {
+      "Authorization": "OAuth y0__xCawISzAxjblgMgmN-QkhQw0vCP7AdUiAuwGzDLqdpYTDF04nVYQY9mHg",
+      "path": "malamute",
+      "status_code": "200"
+    },
+
+    {
+      "Authorization": "OAuth y0__xCawISzAxjblgMgmN-QkhQw0vCP7AdUiAuwGzDLqdpYTDF04nVYQY9mHg",
+      "path": "dogs",
+      "status_code": "404"
+    },
+
+    {
+      "Authorization": "OAuth xCawISzAxjblgMgmN-QkhQw0vCP7AdUiAuwGzDLqdpYTDF04nVYQY9mHg",
+      "path": "dogs",
+      "status_code": "401"
+    }
+  ],
+
+  "test_case_put": [
+    {
+      "Authorization": "OAuth y0__xCawISzAxjblgMgmN-QkhQw0vCP7AdUiAuwGzDLqdpYTDF04nVYQY9mHg",
+      "path": "malamute",
+      "status_code": "409"
+    },
+
+    {
+      "Authorization": "OAuth y0__xCawISzAxjblgMgmN-QkhQw0vCP7AdUiAuwGzDLqdpYTDF04nVYQY9mHg",
+      "path": "fisher",
+      "status_code": "201"
+    }
+  ],
+
+  "test_case_delete": [
+    {
+      "Authorization": "OAuth y0__xCawISzAxjblgMgmN-QkhQw0vCP7AdUiAuwGzDLqdpYTDF04nVYQY9mHg",
+      "path": "dog",
+      "status_code": "404"
+    },
+
+    {
+      "Authorization": "OAuth y0__xCawISzAxjblgMgmN-QkhQw0vCP7AdUiAuwGzDLqdpYTDF04nVYQY9mHg",
+      "path": "fisher",
+      "status_code": "204"
+    }
+  ]
+}
